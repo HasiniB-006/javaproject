@@ -1,0 +1,7 @@
+*.class
+build/
+.vscode/
+*.db
+*.sqlite
+*.sqlite3
+target/
