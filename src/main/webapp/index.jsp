@@ -4,7 +4,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Vehicle Showroom | Dashboard</title>
+    <title>AUTOZEN | Vehicle Showroom</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <style>
@@ -246,7 +246,7 @@
 </section>
 
 <footer>
-    © 2026 VELOCITY | Vehicle Showroom Management System
+   © 2026 AUTOZEN | Vehicle Showroom Management System
 </footer>
 
 </body>
