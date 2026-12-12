@@ -228,7 +228,7 @@
                 Explore and manage vehicle information
                 available in the showroom.
             </p>
-            <span class="coming">COMING SOON</span>
+            <a href="vehicles">OPEN MODULE →</a>
         </div>
 
         <div class="card">
@@ -239,26 +239,6 @@
                 and estimate the final vehicle cost.
             </p>
             <a href="registration.jsp">OPEN MODULE →</a>
-        </div>
-
-        <div class="card">
-            <div class="number">03 / MODULE</div>
-            <h3>Customer Management</h3>
-            <p>
-                Organize customer information and
-                manage showroom customer records.
-            </p>
-            <span class="coming">COMING SOON</span>
-        </div>
-
-        <div class="card">
-            <div class="number">04 / MODULE</div>
-            <h3>Reports & Analytics</h3>
-            <p>
-                Access showroom reports and understand
-                important business information.
-            </p>
-            <span class="coming">COMING SOON</span>
         </div>
 
     </div>
