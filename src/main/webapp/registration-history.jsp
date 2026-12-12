@@ -136,7 +136,13 @@
             </tr>
 
             <%
-                String url = "jdbc:sqlite:registration.db";
+               String dbPath = System.getenv("AUTOZEN_SQLITE_PATH");
+
+if (dbPath == null || dbPath.isBlank()) {
+    dbPath = "registration.db";
+}
+
+String url = "jdbc:sqlite:" + dbPath;
                 boolean found = false;
 
                 try {
