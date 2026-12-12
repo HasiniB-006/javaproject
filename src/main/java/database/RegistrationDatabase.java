@@ -8,7 +8,11 @@ import java.sql.PreparedStatement;
 public class RegistrationDatabase {
 
     private static final String URL =
-            "jdbc:sqlite:registration.db";
+        "jdbc:sqlite:" +
+        System.getenv().getOrDefault(
+            "AUTOZEN_SQLITE_PATH",
+            "registration.db"
+        );
 
     public static void saveRegistration(
             String vehicleName,

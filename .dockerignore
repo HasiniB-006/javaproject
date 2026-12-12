@@ -1,0 +1,8 @@
+.git
+.vscode
+build
+*.class
+*.db
+*.sqlite
+*.sqlite3
+RegistrationTest.class
